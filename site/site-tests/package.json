@@ -12,7 +12,7 @@
     "http-status": "^1.7.4",
     "jest": "^29.7.0",
     "jest-dev-server": "^10.1.4",
-    "linkinator": "^6.1.1",
+    "linkinator": "^8.1.0",
     "node-libcurl": "^4.0.0",
     "promise-retry": "^2.0.1"
   }
